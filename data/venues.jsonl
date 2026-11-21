@@ -1,0 +1,3 @@
+{"venue":"yard","capacity":42,"access":["general"],"turnover":5,"categories":["outdoor"]}
+{"venue":"hall","capacity":24,"access":["general","wheel","assisted"],"turnover":10,"categories":["fitness","adapted"]}
+{"venue":"studio","capacity":15,"access":["wheel","assisted"],"turnover":5,"categories":["fitness","adapted"]}

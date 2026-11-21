@@ -1,0 +1,65 @@
+{
+  "groups": [
+    "group",
+    "students",
+    "access",
+    "splittable"
+  ],
+  "periods": [
+    "period",
+    "weekday",
+    "start",
+    "end"
+  ],
+  "venues": [
+    "venue",
+    "capacity",
+    "access",
+    "turnover",
+    "categories"
+  ],
+  "staff": [
+    "staff",
+    "qualifications",
+    "periods"
+  ],
+  "bookings": [
+    "event",
+    "period",
+    "groups",
+    "venue",
+    "category",
+    "staff",
+    "locked"
+  ],
+  "observations": [
+    "observation",
+    "event",
+    "group",
+    "students",
+    "minutes"
+  ],
+  "scenarios": [
+    "scenario",
+    "row",
+    "unavailable_kind",
+    "unavailable",
+    "periods"
+  ],
+  "alternatives": [
+    "plan",
+    "event",
+    "period",
+    "venue",
+    "category",
+    "staff"
+  ],
+  "opportunity": [
+    "rule",
+    "group",
+    "category",
+    "weekly_minimum",
+    "minimum_session",
+    "substitute_for"
+  ]
+}

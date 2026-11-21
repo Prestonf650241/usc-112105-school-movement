@@ -1,0 +1,9 @@
+{"plan":"dry_A","event":"e1","period":"t1","venue":"hall","category":"fitness","staff":"T1"}
+{"plan":"dry_A","event":"e3","period":"t3","venue":"yard","category":"outdoor","staff":"T1"}
+{"plan":"dry_A","event":"e5","period":"t6","venue":"yard","category":"outdoor","staff":"T1"}
+{"plan":"mix_B","event":"e1","period":"t3","venue":"yard","category":"outdoor","staff":"T1"}
+{"plan":"mix_B","event":"e3","period":"t1","venue":"studio","category":"fitness","staff":"T3"}
+{"plan":"mix_B","event":"e6","period":"t5","venue":"hall","category":"adapted","staff":"T2"}
+{"plan":"shift_C","event":"e7","period":"t9","venue":"hall","category":"adapted","staff":"T2"}
+{"plan":"shift_C","event":"e8","period":"t7","venue":"studio","category":"fitness","staff":"T3"}
+{"plan":"shift_C","event":"e9","period":"t8","venue":"yard","category":"outdoor","staff":"T1"}

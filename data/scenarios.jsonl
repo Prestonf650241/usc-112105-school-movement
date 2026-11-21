@@ -1,0 +1,3 @@
+{"scenario":"rain","row":"r1","unavailable_kind":"venue","unavailable":"yard","periods":["t1","t2","t3"]}
+{"scenario":"rain","row":"r2","unavailable_kind":"venue","unavailable":"yard","periods":["t7","t8","t9"]}
+{"scenario":"staff-leave","row":"r3","unavailable_kind":"staff","unavailable":"T3","periods":["t5","t6","t7"]}

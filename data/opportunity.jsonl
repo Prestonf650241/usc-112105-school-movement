@@ -1,0 +1,5 @@
+{"rule":"m1","group":"G1","category":"fitness","weekly_minimum":25,"minimum_session":20,"substitute_for":["outdoor"]}
+{"rule":"m2","group":"G2","category":"fitness","weekly_minimum":30,"minimum_session":20,"substitute_for":[]}
+{"rule":"m3","group":"G4","category":"adapted","weekly_minimum":35,"minimum_session":25,"substitute_for":[]}
+{"rule":"m4","group":"G5","category":"adapted","weekly_minimum":30,"minimum_session":25,"substitute_for":[]}
+{"rule":"m5","group":"G3","category":"outdoor","weekly_minimum":30,"minimum_session":20,"substitute_for":[]}

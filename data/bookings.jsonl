@@ -1,0 +1,9 @@
+{"event":"e1","period":"t1","groups":["G1"],"venue":"yard","category":"outdoor","staff":"T1","locked":false}
+{"event":"e2","period":"t2","groups":["G2","G5"],"venue":"hall","category":"fitness","staff":"T2","locked":true}
+{"event":"e3","period":"t3","groups":["G3"],"venue":"yard","category":"outdoor","staff":"T1","locked":false}
+{"event":"e4","period":"t4","groups":["G4"],"venue":"hall","category":"adapted","staff":"T2","locked":true}
+{"event":"e5","period":"t5","groups":["G1","G3"],"venue":"yard","category":"outdoor","staff":"T1","locked":false}
+{"event":"e6","period":"t6","groups":["G2"],"venue":"studio","category":"fitness","staff":"T3","locked":false}
+{"event":"e7","period":"t7","groups":["G5"],"venue":"hall","category":"adapted","staff":"T2","locked":false}
+{"event":"e8","period":"t8","groups":["G4"],"venue":"studio","category":"fitness","staff":"T3","locked":false}
+{"event":"e9","period":"t9","groups":["G1"],"venue":"yard","category":"outdoor","staff":"T1","locked":false}

@@ -1,0 +1,5 @@
+{"group":"G1","students":24,"access":"general","splittable":true}
+{"group":"G2","students":9,"access":"wheel","splittable":false}
+{"group":"G3","students":18,"access":"general","splittable":false}
+{"group":"G4","students":7,"access":"assisted","splittable":false}
+{"group":"G5","students":12,"access":"wheel","splittable":true}

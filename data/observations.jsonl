@@ -1,0 +1,5 @@
+{"observation":"o1","event":"e1","group":"G1","students":20,"minutes":30}
+{"observation":"o2","event":"e2","group":"G2","students":9,"minutes":25}
+{"observation":"o3","event":"e2","group":"G5","students":7,"minutes":20}
+{"observation":"o4","event":"e4","group":"G4","students":0,"minutes":0}
+{"observation":"o5","event":"e9","group":"G1","students":21,"minutes":29}
